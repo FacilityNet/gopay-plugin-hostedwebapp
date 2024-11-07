@@ -1,11 +1,18 @@
 {
-  "version": "0.5.0",
-  "name": "gopay-plugin-hostedwebapp",
+  "version": "0.5.1",
+  "name": "@facilitynet/gopay-plugin-hostedwebapp",
   "cordova_name": "GoPay Cordova Hosted Web App Plugin",
   "description": "GoPay Cordova Hosted Web App Plugin",
   "repository": {
     "type": "git",
-    "url": "https://github.com/FacilityNet/gopay-plugin-hostedwebapp.git"
+    "url": "git+https://github.com/FacilityNet/gopay-plugin-hostedwebapp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/FacilityNet/gopay-plugin-hostedwebapp/issues"
+  },
+  "homepage": "https://github.com/FacilityNet/gopay-plugin-hostedwebapp#readme",
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
   },
   "keywords": [
     "cordova",

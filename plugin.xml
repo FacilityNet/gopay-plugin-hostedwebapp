@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <plugin xmlns="http://apache.org/cordova/ns/plugins/1.0"
-    id="gopay-plugin-hostedwebapp"
-    version="0.5.0">
+    id="@facilitynet/gopay-plugin-hostedwebapp"
+    version="0.5.1">
     <name>HostedWebApp</name>
     <description>Hosted Web App Plugin</description>
     <license>MIT License</license>
